@@ -1,0 +1,8 @@
+name: Scene Filename Mapper
+description: Match a regular expression against scene filenames and map the captured text (optionally post-processed by a second regex) to scene metadata fields or custom fields, with preview.
+version: 0.2.0
+ui:
+  javascript:
+    - sceneFilenameMapper.js
+  css:
+    - sceneFilenameMapper.css
