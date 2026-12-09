@@ -152,4 +152,4 @@ More examples are built into the **How to build a regex** popup, each with a **U
 
 ## License
 
-Add the license of your choice here (for example MIT).
+MIT
