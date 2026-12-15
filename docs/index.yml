@@ -2,7 +2,7 @@
   name: Scene Filename Mapper
   metadata:
     description: "Match a regular expression against scene filenames and map the captured text (optionally post-processed by a second regex) to scene metadata fields or custom fields, with preview."
-  version: 0.2.0
-  date: 2026-12-09 20:31:33
+  version: 0.2.1
+  date: 2026-12-15 03:56:49
   path: sceneFilenameMapper.zip
-  sha256: bff35f803408604bf05ad7de05ed39283e90400901c6fba9f52f0c52c1b9a073
+  sha256: 38c84fae01104ce467ed71851010351de112fa35572a9210221560fad88b4c69

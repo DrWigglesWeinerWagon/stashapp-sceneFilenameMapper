@@ -1,8 +1,9 @@
 /*
  * Scene Filename Mapper
- * Version: 0.2.0
+ * Version: 0.2.1
  *
  * Changelog
+ *   0.2.1  Guard against the script being run twice (Stash can re-run plugin scripts).
  *   0.2.0  How-to regex help button, history of last 10 filename regexes,
  *          YYYY and YYYY-MM accepted as dates, tooltips on flag letters.
  *   0.1.0  Initial version.
@@ -10,7 +11,11 @@
 (function () {
   "use strict";
 
-  const VERSION = "0.2.0";
+  // Stash can re-run plugin scripts while it polls tasks; running twice would stack page observers.
+  if (window.__sceneFilenameMapperLoaded) return;
+  window.__sceneFilenameMapperLoaded = true;
+
+  const VERSION = "0.2.1";
   const BTN_ID = "sfm-open-button";
   const STORE_KEY = "sceneFilenameMapper.state.v1";
   const HISTORY_KEY = "sceneFilenameMapper.history.v1";

@@ -2,7 +2,7 @@
 
 A [Stash](https://github.com/stashapp/stash) UI plugin that matches a regular expression against scene filenames and maps the captured text to scene metadata fields, including **custom fields**. Each mapping can post-process the captured text with a secondary regex before it is saved. Everything is previewed before it is written.
 
-Version: **0.2.0**
+Version: **0.2.1**
 
 Stash's built-in *Scene Filename Parser* only fills a fixed set of fields. This plugin lets you fill others (Studio Code, Director, Details, URLs, custom fields) and transform values on the way in.
 
@@ -147,6 +147,7 @@ More examples are built into the **How to build a regex** popup, each with a **U
 
 ## Changelog
 
+- **0.2.1**: Guard against the script being run twice.
 - **0.2.0**: How-to regex popup, history of the last 10 filename regexes, `YYYY` and `YYYY-MM` accepted as dates, tooltips on flag letters.
 - **0.1.0**: Initial version.
 
