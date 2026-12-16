@@ -153,4 +153,4 @@ More examples are built into the **How to build a regex** popup, each with a **U
 
 ## License
 
-MIT
+Released under the MIT License.
